@@ -1,0 +1,18 @@
+.footer ul li i {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.footer {
+    background-color: #2c3e50;
+}
+.footerCopyR{
+    background-color: #1A252F;
+    color: #fff;
+}
+

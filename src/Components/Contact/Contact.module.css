@@ -1,0 +1,41 @@
+.contact {
+  display: flex;
+  color: #000;
+  padding-top:120px ;
+  padding-bottom: 80px;
+}
+
+.contact div span {
+  width: 120px;
+  height: 4px;
+  background-color: #000;
+  display: block;
+}
+
+
+
+.inputs label {
+  position: absolute;
+  left: 15px;
+  top: 70%; 
+  transform: translateY(-50%);
+  pointer-events: none;
+  opacity: 0; 
+  transition: 0.3s ease all;
+  font-size: 0.8rem;
+  color: #28a745;
+}
+
+
+.inputs input:not(:placeholder-shown) + label {
+  top: 0;           
+  opacity: 1;       
+  font-size: 0.8rem;
+}
+
+.inputs input:focus,
+.inputs textarea:focus {
+  outline: none; 
+  box-shadow: none; 
+  border-color: #28a745; 
+}
